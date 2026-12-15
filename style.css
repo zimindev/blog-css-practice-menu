@@ -1,0 +1,62 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #161b22;
+  border-radius: 14px;
+}
+
+.logo { font-weight: 700; font-size: 1.3rem; }
+
+.header a { color: #fff; text-decoration: none; }
+
+.nav { display: flex; gap: 24px; }
+.nav a:hover { color: #79c0ff; }
+
+.burger { display: none; }
+
+.burger {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.burger__input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.burger__icon {
+  position: absolute;
+  top: 21px;
+  left: 8px;
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  box-shadow: 0 -9px #fff, 0 9px #fff;
+  pointer-events: none;
+}
+
+.burger__input:focus-visible + .burger__icon {
+  outline: 2px solid #79c0ff;
+  outline-offset: 14px;
+}
+
+@media (max-width: 640px) {
+  .burger { display: block; }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 16px;
+  }
+
+  .header:has(.burger__input:checked) .nav { display: flex; }
+}

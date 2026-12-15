@@ -1,0 +1,12 @@
+@media (max-width: 640px) {
+  .burger { display: block; }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 16px;
+  }
+
+  .header:has(.burger__input:checked) .nav { display: flex; }
+}

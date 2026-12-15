@@ -1,0 +1,30 @@
+.burger {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.burger__input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.burger__icon {
+  position: absolute;
+  top: 21px;
+  left: 8px;
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  box-shadow: 0 -9px #fff, 0 9px #fff;
+  pointer-events: none;
+}
+
+.burger__input:focus-visible + .burger__icon {
+  outline: 2px solid #79c0ff;
+  outline-offset: 14px;
+}

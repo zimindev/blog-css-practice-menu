@@ -1,0 +1,18 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #161b22;
+  border-radius: 14px;
+}
+
+.logo { font-weight: 700; font-size: 1.3rem; }
+
+.header a { color: #fff; text-decoration: none; }
+
+.nav { display: flex; gap: 24px; }
+.nav a:hover { color: #79c0ff; }
+
+.burger { display: none; }
